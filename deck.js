@@ -6,7 +6,7 @@ let i = Math.min(Math.max(parseInt(location.hash.slice(1), 10) - 1 || 0, 0), sli
 
 function fit() {
   const s = Math.min(innerWidth / 1600, innerHeight / 900);
-  deck.style.transform = `scale(${s})`;
+  deck.style.transform = `translate(-50%, -50%) scale(${s})`;
 }
 function show(n) {
   i = Math.min(Math.max(n, 0), slides.length - 1);
