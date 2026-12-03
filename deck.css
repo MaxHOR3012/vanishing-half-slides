@@ -161,3 +161,101 @@ blockquote.ph { border: 2px dashed var(--coral); border-radius: 10px; padding: 1
   .controls { display: none; }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* ============ PHONE PORTRAIT ============
+   In portrait, slides are not scaled down. Each slide becomes a full-screen
+   page with its own readable layout; long slides scroll inside themselves. */
+.portrait .viewport { overflow: hidden; }
+.portrait .deck { position: absolute; inset: 0; left: 0; top: 0; width: 100%; height: 100%; transform: none !important; }
+.portrait .slide { padding: 58px 22px 96px; font-size: 16.5px; line-height: 1.45; overflow-x: hidden; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.portrait h2 { font-size: 38px; }
+.portrait .num, .portrait .kicker, .portrait .theme, .portrait .turn-label, .portrait .lane h3, .portrait .legend, .portrait .names { font-size: 12px; }
+.portrait .head { margin-bottom: 22px; }
+
+/* 1 title */
+.portrait .s-title { padding: 0; }
+.portrait .title-text { position: relative; left: auto; top: auto; width: auto; padding: 64px 22px 0; }
+.portrait .s-title .kicker { margin-bottom: 16px; }
+.portrait .s-title h1 { font-size: 58px; }
+.portrait .title-sub { font-size: 27px; margin-top: 14px; }
+.portrait .title-lede { font-size: 17px; margin-top: 14px; }
+.portrait .s-title .sun { width: 62vw; right: -8vw; top: auto; bottom: 24vh; }
+.portrait .s-title .twins { width: 112vw; right: -6vw; bottom: 0; }
+.portrait .s-title .land { height: 22vh; }
+
+/* 2 mallard */
+.portrait .s-mallard { display: block; }
+.portrait .s-mallard h2 { margin-bottom: 16px; }
+.portrait .s-mallard .big { font-size: 22px; margin-bottom: 14px; }
+.portrait .s-mallard p { max-width: none; margin-bottom: 12px; }
+.portrait .col-img { margin: 22px 10px 0 0; }
+.portrait .col-img img { box-shadow: 10px 10px 0 var(--coral); }
+
+/* 3 twins */
+.portrait .pair { grid-template-columns: 1fr; gap: 16px; }
+.portrait .card { grid-template-columns: 62px 1fr; gap: 14px; padding: 18px 16px 10px 10px; border-radius: 16px; }
+.portrait .walker { width: 62px; height: 220px; }
+.portrait .card h3 { font-size: 34px; }
+.portrait .tag { margin: 2px 0 10px; font-size: 15px; }
+.portrait dl { font-size: 15.5px; }
+.portrait dt { font-size: 11px; padding-top: 6px; }
+.portrait dd { margin-bottom: 8px; }
+
+/* 4 identity map */
+.portrait .s-map .head { display: block; }
+.portrait .s-map .head .num { position: static; }
+.portrait .legend { margin: 10px 0 0; }
+.portrait .legend .dot:first-child { margin-left: 0; }
+.portrait .map { grid-template-columns: 1fr; grid-template-rows: none; height: auto; gap: 14px; }
+.portrait .core { grid-column: 1; grid-row: auto; order: -1; width: 130px; height: 130px; justify-self: center; margin: 14px 0 18px; }
+.portrait .core::before { inset: -12px; }
+.portrait .core span { font-size: 24px; }
+.portrait .f1, .portrait .f2, .portrait .f3, .portrait .f4 { grid-column: 1; grid-row: auto; }
+.portrait .f { grid-template-columns: 60px 1fr; column-gap: 14px; padding: 14px 16px; border-radius: 14px; }
+.portrait .f img { width: 60px; height: 60px; }
+.portrait .f h3 { font-size: 19px; margin-bottom: 8px; }
+.portrait .f p { font-size: 15.5px; padding-left: 10px; }
+
+/* 5 two paths */
+.portrait .s-paths .road { width: 70vw; right: -20vw; top: -10px; opacity: .3; }
+.portrait .shared { flex-direction: column; width: auto; }
+.portrait .shared li { border-top: 0; border-left: 4px solid var(--navy); padding: 0 0 16px 20px; font-size: 16px; }
+.portrait .shared li::before { top: 0; left: -12px; width: 14px; height: 14px; border-width: 4px; }
+.portrait .shared b, .portrait .lane b { font-size: 14px; }
+.portrait .turn { width: auto; margin-top: 6px; grid-template-columns: 1fr; gap: 6px; padding: 16px 18px; font-size: 16px; }
+.portrait .fork { display: none; }
+.portrait .lanes { position: static; width: auto; grid-template-columns: 1fr; gap: 26px; margin-top: 26px; }
+.portrait .lane ul { flex-direction: column; gap: 10px; }
+.portrait .lane li { font-size: 15.5px; padding-top: 8px; }
+.portrait .end { font-size: 16px; margin-top: 10px; }
+
+/* 6 quotes */
+.portrait .s-quotes .book { display: none; }
+.portrait .quotes { grid-template-columns: 1fr; gap: 18px; }
+.portrait .q { min-height: 0; padding: 20px 20px 18px; border-radius: 16px; }
+.portrait .q::before { font-size: 90px; right: 16px; }
+.portrait .theme { margin: 0 0 12px; }
+.portrait blockquote { font-size: 19px; }
+.portrait .page { font-size: 12px; }
+.portrait .why { font-size: 15.5px; margin-top: 14px; padding-top: 12px; }
+
+/* 7 statement */
+.portrait .s-statement { display: block; }
+.portrait .s-statement h2 { font-size: 40px; }
+.portrait .names { margin: 14px 0 22px; }
+.portrait .st-body { font-size: 16.5px; position: relative; }
+.portrait .st-body p:first-child::first-letter { font-size: 56px; margin: 4px 8px 0 0; }
+.portrait .s-statement .city { width: 100%; opacity: .18; }
+
+/* 8 end */
+.portrait .s-end { padding: 0 22px; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.portrait .s-end .sun { width: 86vw; transform: translate(-50%, -62%); }
+.portrait .s-end .w { height: 28vh; }
+.portrait .s-end .w.d { left: 8vw; } .portrait .s-end .w.s { right: 8vw; }
+.portrait .end-q br { display: none; }
+.portrait .end-q { max-width: 300px; font-size: 34px; line-height: 1.02; margin-bottom: 18px; transform: translateY(-8vh); }
+.portrait .s-end .kicker { transform: translateY(-8vh); }
+
+/* phone controls: bigger, always visible */
+.portrait .controls { left: 50%; right: auto; transform: translateX(-50%); bottom: 14px; opacity: 1; background: rgba(18,25,42,.88); padding: 6px 8px; border-radius: 30px; gap: 14px; font-size: 13px; }
+.portrait .controls button { width: 44px; height: 44px; font-size: 20px; }
